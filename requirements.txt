@@ -1,0 +1,6 @@
+pyTelegramBotAPI>=4.26,<5
+pymongo[srv]>=4.10,<5
+Flask>=3.0,<4
+APScheduler>=3.10,<4
+razorpay>=1.4,<2
+gunicorn>=22,<24
